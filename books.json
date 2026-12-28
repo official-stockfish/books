@@ -279,6 +279,14 @@
         "max_depth": 16,
         "sri": "QHAU1P3LurcJr7UTRI7HZCVFsoYBWC3OTsBqZY/FfQA6VQo3MmECWtByB4gVACW5"
     },
+    "UHO_Lichess_90110_v1.epd": {
+        "total": 2000000,
+        "white": 1065829,
+        "black": 934171,
+        "min_depth": 2,
+        "max_depth": 20,
+        "sri": "1Y9d57VF3eUbuZmCzQzJPsErSWIL/x+ctJBG1l/Bg6CobrwIFzje9UoRTQdqT/fY"
+    },
     "UHO_MEGA_2022_+110_+149.pgn": {
         "total": 321412,
         "white": 321412,
