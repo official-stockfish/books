@@ -46,6 +46,7 @@ The following table gives a brief overview of the available books.
 | `UHO_endgames_4555_v2.epd` | 92931 | 47523 | 45408 | 23 | 393 |
 | `UHO_Lichess_4560_v1.epd` | 2641497 | 1358611 | 1282886 | 2 | 46 |
 | `UHO_Lichess_4852_v1.epd` | 2632036 | 1457270 | 1174766 | 2 | 16 |
+| `UHO_Lichess_90110_v1.epd` | 2000000 | 1065829 | 934171 | 2 | 20 |
 | `UHO_MEGA_2022_+110_+149.pgn` | 321412 | 321412 | 0 | 16 | 16 |
 | `UHO_XXL_+0.80_+1.09.pgn` | 261028 | 261028 | 0 | 16 | 16 |
 | `UHO_XXL_+0.90_+1.19.pgn` | 223070 | 223070 | 0 | 16 | 16 |
